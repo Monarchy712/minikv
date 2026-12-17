@@ -1,0 +1,3 @@
+Four parts: one sentence on what minikv is, how to build and run it, the example session, and the roadmap table v1.0 to v4. Then git tag v0.1, push the tag, and create a GitHub Release.
+Done when: all tests pass, the session at the top of this doc works exactly, and the v0.1 tag is on GitHub.
+Search words: CMake FetchContent googletest, C++ unordered_map vs map, C++ split string istringstream, git tag push github release.

@@ -1,3 +1,5 @@
+# minikv design (v0.1)
+
 ## GOAL : 
 To create a key-value storage in-memory only, and not storing on disk.
 
@@ -9,6 +11,8 @@ To create a key-value storage in-memory only, and not storing on disk.
 |DEL key|1 if deleted, 0 if absent|v0.1|
 |EXISTS key|1 or 0|v0.1|
 |DBSIZE|number of keys|v0.1|
+|unknown command|ERR unknown command 'FOO'|v0.1|
+|wrong arg count|ERR wrong number of arguments for 'SET'|v0.1|
 
 ## DATA STRUCTURES : 
 We use unordered_map(string, string) because avg. lookup is O(1), and we dont require keys in sorted order.
